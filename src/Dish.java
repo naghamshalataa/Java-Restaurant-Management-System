@@ -1,5 +1,3 @@
-//נגם שלאעטה 325219012
-//מרח סח 214295677
 import java.util.ArrayList;
 import java.util.List;
 
